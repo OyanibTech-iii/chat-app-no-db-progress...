@@ -1,0 +1,39 @@
+{
+  "name": "pacifichetchat",
+  "version": "1.0.0",
+  "description": "A modern React-based chat application inspired by Shark Chat JS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "client": "cd client && npm start",
+    "client:build": "cd client && npm run build",
+    "dev:full": "concurrently \"npm run dev\" \"npm run client\"",
+    "install:client": "cd client && npm install",
+    "build": "npm run client:build"
+  },
+  "keywords": [
+    "chat",
+    "real-time",
+    "websockets",
+    "nodejs",
+    "react"
+  ],
+  "author": "PacifiChetChat Team",
+  "license": "MIT",
+  "dependencies": {
+    "@ably/chat": "^0.11.0",
+    "ably": "^2.11.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "ioredis": "^5.7.0",
+    "redis": "^5.8.2",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1"
+  }
+}
