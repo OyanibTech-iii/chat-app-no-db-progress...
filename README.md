@@ -1,4 +1,4 @@
-# 🌊 PacifiChetChat
+# 🌊 PacifiChat app
 status : Unfinished 
 A modern, real-time chat application built with React, TypeScript, and Ably, featuring a beautiful ocean-themed UI and seamless real-time communication.
 
